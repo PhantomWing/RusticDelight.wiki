@@ -1,0 +1,45 @@
+Here is an overview of all the items added in the latest version of Rustic Delight.
+
+### Overview
+- Bag of Cotton Seeds
+- Bag of Bell Pepper Seeds
+- Bag of Coffee Beans
+- Bag of Roasted Coffee Beans
+- Cotton Boll Crate
+- Green Bell Pepper Crate
+- Yellow Bell Pepper Crate
+- Red Bell Pepper Crate
+- Wild Cotton
+- Wild Bell Peppers
+- Wild Coffee
+- Cotton Boll
+- Green Bell Pepper
+- Yellow Bell Pepper
+- Red Bell Pepper
+- Cotton Seeds
+- Bell Pepper Seeds
+- Coffee Beans
+- Roasted Coffee Beans
+- Golden Coffee Beans
+- Raw Calamari
+- Cooked Calamari
+- Roasted Green Bell Pepper
+- Roasted Yellow Bell Pepper
+- Roasted Red Bell Pepper
+- Coffee
+- Milk Coffee
+- Chocolate Coffee
+- Honey Coffee
+- Syrup Coffee
+- Dark Coffee
+- Cooking Oil
+- Syrup
+- Batter
+- Potato Slices
+- Roasted Potato Slices
+- Green Bell Pepper Slice
+- Yellow Bell Pepper Slice
+- Red Bell Pepper Slice
+- Roasted Green Bell Pepper Slice
+- Roasted Yellow Bell Pepper Slice
+- Roasted Red Bell Pepper Slice
