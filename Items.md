@@ -43,3 +43,49 @@ Here is an overview of all the items added in the latest version of Rustic Delig
 - Roasted Green Bell Pepper Slice
 - Roasted Yellow Bell Pepper Slice
 - Roasted Red Bell Pepper Slice
+- Raw Calamari Slice
+- Cooked Calamari Slice
+- Syrup Cheesecake
+- Slice of Syrup Cheesecake
+- Cherry Blossom Cheesecake
+- Slice of Cherry Blossom Cheesecake
+- Syrup Cookie
+- Cherry Blossom Cookie
+- Coffee Cookie
+- Syrup Sandwich
+- Fruit Beignet
+- Pancakes
+- Pancake
+- Honey Pancakes
+- Honey Pancake
+- Chocolate Pancakes
+- Chocolate Pancake
+- Cherry Blossom Pancakes
+- Cherry Blossom Pancake
+- Vegetable Pancakes
+- Vegetable Pancake
+- Pumpkin Pancakes
+- Pumpkin Pancake
+- Potato Salad
+- Sweet Salad
+- Stuffed Green Bell Pepper
+- Stuffed Yellow Bell Pepper
+- Stuffed Red Bell Pepper
+- Fried Dough
+- Fried Dumplings
+- Spring Rolls
+- Green Bell Pepper Roll
+- Yellow Bell Pepper Roll
+- Red Bell Pepper Roll
+- Calamari Roll
+- Cherry Blossom Roll
+- Bell Pepper Soup
+- Bell Pepper Pasta
+- Fried Calamari
+- Fried Chicken
+- Fried Mushrooms
+- Coffee-Braised Beef
+- Rice Roll Royale
+- Potion of Haste
+- Splash Potion of Haste
+- Lingering Potion of Haste
