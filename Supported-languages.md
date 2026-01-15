@@ -1,4 +1,3 @@
-## Supported languages
 Below is a list of all languages currently supported by Rustic Delight. A huge thank you to anyone who contributed!
 
 ✅ English
